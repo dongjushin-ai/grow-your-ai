@@ -146,4 +146,4 @@ Note: this game is not a chatbot and has no generative AI features. It is a free
 - 카테고리: 시뮬레이션 (또는 캐주얼)
 - 태그: 방치형, 시뮬레이션, 픽셀 아트, 싱글플레이어, 오프라인
 - 연락처 이메일: (개발자 계정 이메일, 공개됨)
-- 개인정보처리방침 URL: https://dongjushin-ai.github.io/steam_game_2/privacy.html
+- 개인정보처리방침 URL: https://dongjushin-ai.github.io/grow-your-ai/privacy.html

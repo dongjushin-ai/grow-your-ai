@@ -13,7 +13,7 @@
 ```bash
 git clone https://github.com/h4ckf0r0day/obscura && cd obscura
 cargo build --release -p obscura-cli          # 약 5분
-OBSCURA=$PWD/target/release/obscura ../steam_game_2/research/scripts/collect.sh
+OBSCURA=$PWD/target/release/obscura ../grow-your-ai/research/scripts/collect.sh
 ```
 - `scripts/urls.txt` — 수집 대상 URL 197개
 - `scripts/extract2.js` — 본문만 남기는 추출 스크립트(각주·내비게이션 제거, `--eval`로 실행)

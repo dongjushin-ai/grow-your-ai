@@ -34,7 +34,7 @@ import { UI_SKINS, rarityName, emptyLook, eraReached, itemUnlocked, itemsOf, loo
 const pctCap = (v: number) => (v >= 10 ? "999%+" : fmtPct(v));
 
 /** 스토어 등록에 적는 주소와 같아야 한다 (public/privacy.html → GitHub Pages) */
-const PRIVACY_URL = "https://dongjushin-ai.github.io/steam_game_2/privacy.html";
+const PRIVACY_URL = "https://dongjushin-ai.github.io/grow-your-ai/privacy.html";
 
 export type TabId = "service" | "infra" | "research" | "bench" | "codex";
 

@@ -16,7 +16,7 @@
    - Settings › General › 맨 아래 Danger Zone › Change visibility → Public (무료 계정의 Pages는 공개 저장소만 됨. 10/15 기록 검사: 비밀값·개인 이메일 없음, 커밋 작성자는 전부 noreply 주소. 회사 공식 문서 사본 7개는 공개 전에 지움)
    - Settings › Pages › Build and deployment › Source: **GitHub Actions**
    - Actions › Test & Deploy › Run workflow (브랜치: 기본 브랜치). 10/15 시험 실행: 테스트·빌드 통과, 게시 단계만 'Pages가 꺼져 있음(404)'으로 실패 → 위 두 설정 뒤 다시 실행하면 된다
-   - 확인: https://dongjushin-ai.github.io/steam_game_2/privacy.html (웹 버전 게임도 같은 주소의 첫 화면에 올라간다)
+   - 확인: https://dongjushin-ai.github.io/grow-your-ai/privacy.html (웹 버전 게임도 같은 주소의 첫 화면에 올라간다)
    - 이 저장소엔 `main` 브랜치가 없고 기본 브랜치가 작업 브랜치라서, 푸시가 아니라 'Run workflow'로 게시한다.
 2. [ ] Play Console 개발자 계정 (25달러, 신원 확인 며칠 걸림)
 3. [ ] 업로드 키 만들기 + 저장소 Actions 비밀값 4개 (아래 3번) → Actions › Android build › Run workflow (versionCode 1) → 결과물 `ai-kiugi-release-aab` 받기 (10/15 시험 실행: 성공, 비밀값이 없어 디버그 APK만 나옴 — 정상)
@@ -84,7 +84,7 @@ GitHub Actions: Actions 탭 → **Android build** → Run workflow (versionCode 
 ## 4. Play Console 양식 답안
 
 ### 앱 콘텐츠 → 개인정보처리방침
-`https://dongjushin-ai.github.io/steam_game_2/privacy.html` (`public/privacy.html`, main에 머지되면 GitHub Pages로 게시)
+`https://dongjushin-ai.github.io/grow-your-ai/privacy.html` (`public/privacy.html`, main에 머지되면 GitHub Pages로 게시)
 → **main 머지 후 주소가 실제로 열리는지 확인**하고 제출.
 
 ### 앱 액세스 권한
